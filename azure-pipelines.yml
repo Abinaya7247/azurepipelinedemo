@@ -1,0 +1,9 @@
+trigger:
+- main
+
+pool:
+  name: Default   # your local agent
+
+steps:
+- script: echo "Pipeline is running on my system!"
+  displayName: 'Run Local Agent'
